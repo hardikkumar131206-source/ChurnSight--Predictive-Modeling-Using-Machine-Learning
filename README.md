@@ -152,5 +152,9 @@ This project is licensed under the MIT License. The dataset is publicly availabl
 
 ##  Author
 
-Built as part of a hands-on machine learning project portfolio.  
-Feel free to fork, star ⭐, or raise an issue if you have questions!
+**Hardik Kumar**
+📧 hardikumar131206@gmail.com
+🔗 [linkedin.com/in](https://www.linkedin.com/in/hardik-kumar-7631a832b)
+🐙 [github.com](https://github.com/hardikkumar131206-source)
+
+---
